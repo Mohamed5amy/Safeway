@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>سيف واي للسياحة | برامج الحج والعمرة من أبوحماد</title>
+  <meta name="description" content="سيف واي للسياحة: برامج حج وعمرة، حجز تذاكر الطيران، النقل السياحي، والسياحة الداخلية والدينية. أبوحماد، الشرقية.">
+  <meta name="theme-color" content="#0B2457">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Readex+Pro:wght@300..700&family=Reem+Kufi:wght@400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=6">
+</head>
+<body>
+
+  <!-- SVG sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-plane" viewBox="0 0 24 24"><path fill="currentColor" d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></symbol>
+      <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.03c-.24.68-1.43 1.32-1.97 1.37-.5.05-1.13.07-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.8-4.18-4.94-4.37-.14-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.5-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.62-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.69-.17 1.37z"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M5 4h3.5l1.8 4.4-2.2 1.4a11 11 0 0 0 6.1 6.1l1.4-2.2L20 15.5V19a1.5 1.5 0 0 1-1.6 1.5C10.6 20 4 13.4 3.5 5.6A1.5 1.5 0 0 1 5 4z"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 21s-7-6.3-7-11.5a7 7 0 0 1 14 0C19 14.7 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+      <symbol id="i-users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.3-5.5 6.5-5.5s5.9 1.9 6.5 5.5"/><path d="M16 4.8a3.3 3.3 0 0 1 0 6.4M18.5 14.8c1.7.7 2.8 2.4 3 5.2"/></g></symbol>
+      <symbol id="i-kaaba" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M4 7.5 12 4l8 3.5v9L12 20l-8-3.5z"/><path d="M4 7.5 12 11l8-3.5M12 11v9"/><path d="M4 10.3l8 3.5 8-3.5" stroke-dasharray="0" opacity=".55"/></g></symbol>
+      <symbol id="i-bus" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="15" rx="3"/><path d="M4 11h16M8 21v-3M16 21v-3M9 6.5h6"/><circle cx="8" cy="14.5" r=".9" fill="currentColor"/><circle cx="16" cy="14.5" r=".9" fill="currentColor"/></g></symbol>
+      <symbol id="i-pyramid" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M2.5 20h19L12 4z"/><path d="M12 4l3.2 16M7 12.5h7.6"/></g></symbol>
+      <symbol id="i-mosque" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20v-6.5a6 6 0 0 1 12 0V20"/><path d="M12 7.5V4.5M3 20h18M10 20v-3a2 2 0 0 1 4 0v3M3.5 20V10M3.5 10l-.9 1.2M3.5 10l.9 1.2"/></g></symbol>
+      <symbol id="i-logo" viewBox="0 0 48 48">
+        <path fill="#E1262D" d="M31 6.2C17.4 2.6 4.3 12.9 7.4 27.1c.8 3.6 2.9 6.7 5.7 8.9-3.9-6.6-2.9-15.9 4.4-22 3.9-3.3 8.4-5.3 13.5-7.8z"/>
+        <path fill="#1F56C3" d="M27.5 13.5a9.5 9.5 0 0 1 9.5 9.5c0 7.6-9.5 18-9.5 18S18 30.6 18 23a9.5 9.5 0 0 1 9.5-9.5z"/>
+        <circle cx="27.5" cy="23" r="3.6" fill="#fff"/>
+        <g transform="translate(38.5 7.5) rotate(55) scale(.42) translate(-12 -12)" fill="#1F56C3"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></g>
+      </symbol>
+    </defs>
+  </svg>
+
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header">
+    <a href="#top" class="brand" aria-label="سيف واي للسياحة، الصفحة الرئيسية">
+      <svg class="brand-mark" aria-hidden="true"><use href="#i-logo"/></svg>
+      <span class="brand-text"><b>سيف واي</b><small>للسياحة والسفر</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="القائمة الرئيسية">
+      <a href="#services">خدماتنا</a>
+      <a href="#programs">برامج العمرة</a>
+      <a href="#journey">رحلتك معنا</a>
+      <a href="#egypt">سياحة داخلية</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+    <a class="btn btn-red btn-sm header-cta" href="https://wa.me/201013800803" data-msg="السلام عليكم، أريد الاستفسار عن برامج سيف واي للسياحة" target="_blank" rel="noopener">
+      <svg aria-hidden="true"><use href="#i-wa"/></svg><span>احجز الآن</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="فتح القائمة"><span></span><span></span></button>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" aria-label="سيف واي للسياحة">
+      <div class="hero-stage">
+        <img class="hero-img" src="https://images.unsplash.com/photo-1713239060784-e6ed820a0715?auto=format&fit=crop&w=2000&q=80" alt="الكعبة المشرفة وقت الغروب من خلف أحد أقواس المسجد الحرام" fetchpriority="high">
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-window" aria-hidden="true"></div>
+
+        <svg class="hero-flight" viewBox="0 0 230 150" aria-hidden="true">
+          <defs>
+            <mask id="flightMask"><path class="flight-mask-path" d="M212 34 C 160 -14, 40 -6, 14 104" pathLength="1" fill="none" stroke="#fff" stroke-width="6"/></mask>
+          </defs>
+          <path id="flightPath" d="M212 34 C 160 -14, 40 -6, 14 104" fill="none" stroke="#1F56C3" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round" mask="url(#flightMask)"/>
+          <circle class="flight-dot" cx="212" cy="34" r="5" fill="#E1262D"/>
+          <text class="flight-label" x="212" y="58" text-anchor="middle">أبوحماد</text>
+          <text class="flight-label end" x="40" y="132" text-anchor="middle">مكة المكرمة</text>
+          <g class="flight-plane">
+            <g transform="rotate(90) translate(-12 -12)"><path fill="#0B2457" d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></g>
+            <animateMotion id="flightAnim" dur="2.6s" begin="indefinite" fill="freeze" rotate="auto" calcMode="spline" keyPoints="0;1" keyTimes="0;1" keySplines=".45 0 .2 1"><mpath href="#flightPath"/></animateMotion>
+          </g>
+        </svg>
+
+        <div class="hero-content">
+          <div class="hero-copy">
+            <h1 class="hero-title">
+              <span class="line"><span>وجهتك الموثوقة</span></span>
+              <span class="line"><span>للحج والعمرة</span></span>
+            </h1>
+            <p class="hero-lead">من أبوحماد والإسماعيلية إلى رحاب مكة والمدينة. برامج متنوعة، وتنظيم احترافي، ومتابعة معك حتى العودة.</p>
+            <div class="hero-actions">
+              <a class="btn btn-red" href="https://wa.me/201013800803" data-msg="السلام عليكم، أريد الاستفسار عن برامج العمرة" target="_blank" rel="noopener">
+                <svg aria-hidden="true"><use href="#i-wa"/></svg>احجز عبر واتساب
+              </a>
+              <a class="btn btn-ghost" href="tel:+201013800803">
+                <svg aria-hidden="true"><use href="#i-phone"/></svg>اتصل بنا
+              </a>
+            </div>
+            <ul class="hero-facts">
+              <li><svg aria-hidden="true"><use href="#i-users"/></svg><span><b>+٢١ ألف</b> متابع على فيسبوك</span></li>
+              <li><svg aria-hidden="true"><use href="#i-pin"/></svg><span>مكتبنا في <b>أبوحماد، الشرقية</b></span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="hero-verse">
+          <p class="verse">﴿ وَأَذِّن فِي النَّاسِ بِالْحَجِّ يَأْتُوكَ رِجَالًا وَعَلَىٰ كُلِّ ضَامِرٍ يَأْتِينَ مِن كُلِّ فَجٍّ عَمِيقٍ ﴾</p>
+          <p class="verse-ref">سورة الحج، الآية ٢٧</p>
+        </div>
+
+        <div class="scroll-cue" aria-hidden="true"><span>مرّر للأسفل</span><i></i></div>
+      </div>
+    </section>
+
+    <!-- ===== SERVICES ===== -->
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-split>كل ما تحتاجه لرحلتك<br>في مكتب واحد</h2>
+          <p data-reveal>من التأشيرة وتذكرة الطيران حتى الأتوبيس الذي ينتظرك عند الوصول، نرتّب التفاصيل كلها بأنفسنا.</p>
+        </div>
+
+        <ul class="svc-list">
+          <li class="svc" data-reveal>
+            <a class="svc-link" href="#programs">
+              <span class="svc-icon"><svg aria-hidden="true"><use href="#i-kaaba"/></svg></span>
+              <span class="svc-body">
+                <h3>برامج الحج والعمرة</h3>
+                <span class="svc-text">برامج على مدار العام بمستويات مختلفة: تأشيرة، وطيران، وسكن قريب من الحرم، وتنقلات بين مكة والمدينة.</span>
+              </span>
+              <span class="svc-media"><img loading="lazy" src="https://images.unsplash.com/photo-1580418827493-f2b22c0a76cb?auto=format&fit=crop&w=640&q=75" alt=""></span>
+            </a>
+          </li>
+          <li class="svc" data-reveal>
+            <a class="svc-link" href="https://wa.me/201013800803" data-msg="السلام عليكم، أريد حجز تذكرة طيران" target="_blank" rel="noopener">
+              <span class="svc-icon"><svg aria-hidden="true"><use href="#i-plane"/></svg></span>
+              <span class="svc-body">
+                <h3>حجز تذاكر الطيران</h3>
+                <span class="svc-text">رحلات داخلية ودولية على مختلف شركات الطيران، ونختار معك أنسب موعد وأفضل سعر متاح.</span>
+              </span>
+              <span class="svc-media"><img loading="lazy" src="https://images.unsplash.com/photo-1593182440709-4b7b56482c55?auto=format&fit=crop&w=640&q=75" alt=""></span>
+            </a>
+          </li>
+          <li class="svc" data-reveal>
+            <a class="svc-link" href="https://wa.me/201013800803" data-msg="السلام عليكم، أريد الاستفسار عن النقل السياحي" target="_blank" rel="noopener">
+              <span class="svc-icon"><svg aria-hidden="true"><use href="#i-bus"/></svg></span>
+              <span class="svc-body">
+                <h3>النقل السياحي</h3>
+                <span class="svc-text">أتوبيسات وميكروباصات مكيّفة للرحلات والمجموعات والمناسبات، بسائقين أصحاب خبرة.</span>
+              </span>
+              <span class="svc-media"><img loading="lazy" src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=640&q=75" alt=""></span>
+            </a>
+          </li>
+          <li class="svc" data-reveal>
+            <a class="svc-link" href="#egypt">
+              <span class="svc-icon"><svg aria-hidden="true"><use href="#i-pyramid"/></svg></span>
+              <span class="svc-body">
+                <h3>السياحة الداخلية</h3>
+                <span class="svc-text">رحلات منظمة إلى القاهرة والأقصر وأسوان والغردقة وشرم الشيخ، مناسبة للعائلات والمجموعات.</span>
+              </span>
+              <span class="svc-media"><img loading="lazy" src="https://images.unsplash.com/photo-1568322445389-f64ac2515020?auto=format&fit=crop&w=640&q=75" alt=""></span>
+            </a>
+          </li>
+          <li class="svc" data-reveal>
+            <a class="svc-link" href="https://wa.me/201013800803" data-msg="السلام عليكم، أريد الاستفسار عن رحلات السياحة الدينية" target="_blank" rel="noopener">
+              <span class="svc-icon"><svg aria-hidden="true"><use href="#i-mosque"/></svg></span>
+              <span class="svc-body">
+                <h3>السياحة الدينية</h3>
+                <span class="svc-text">زيارات لمساجد آل البيت والمزارات الدينية في مصر، ضمن برنامج ليوم واحد أو أكثر.</span>
+              </span>
+              <span class="svc-media"><img loading="lazy" src="https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?auto=format&fit=crop&w=640&q=75" alt=""></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== PROGRAMS (boarding passes) ===== -->
+    <section class="programs" id="programs">
+      <div class="container">
+        <div class="section-head light">
+          <h2 data-split>برامج العمرة لهذا الموسم</h2>
+          <p data-reveal>اختر البرنامج الأقرب لك، وراسلنا لمعرفة المواعيد والأسعار المتاحة وتفاصيل الفنادق.</p>
+        </div>
+
+        <div class="tickets">
+          <article class="ticket" data-reveal="ticket" style="--d:.0s;--r:-4deg">
+            <div class="ticket-main">
+              <header class="ticket-top">
+                <span class="ticket-brand"><svg aria-hidden="true"><use href="#i-logo"/></svg>سيف واي</span>
+                <span class="ticket-tag">على مدار العام</span>
+              </header>
+              <h3>عمرة اقتصادية</h3>
+              <div class="ticket-route">
+                <div class="code"><b>CAI</b><span>القاهرة</span></div>
+                <div class="route-line"><svg aria-hidden="true"><use href="#i-plane"/></svg></div>
+                <div class="code"><b>JED</b><span>جدة</span></div>
+              </div>
+              <dl class="ticket-fields">
+                <div><dt>المدة</dt><dd>١٥ ليلة</dd></div>
+                <div><dt>الإقامة</dt><dd>فنادق ٣ نجوم</dd></div>
+                <div><dt>الزيارة</dt><dd>مكة والمدينة</dd></div>
+                <div><dt>التنقلات</dt><dd>أتوبيس مكيّف</dd></div>
+              </dl>
+            </div>
+            <div class="ticket-stub">
+              <span class="barcode" aria-hidden="true"></span>
+              <a class="btn btn-red btn-sm" href="https://wa.me/201013800803" data-msg="السلام عليكم، أريد الاستفسار عن برنامج العمرة الاقتصادية" target="_blank" rel="noopener">اسأل عن الموعد</a>
+            </div>
+          </article>
+
+          <article class="ticket featured" data-reveal="ticket" style="--d:.12s;--r:2deg">
+            <div class="ticket-main">
+              <header class="ticket-top">
+                <span class="ticket-brand"><svg aria-hidden="true"><use href="#i-logo"/></svg>سيف واي</span>
+                <span class="ticket-tag gold">رمضان ١٤٤٨هـ</span>
+              </header>
+              <h3>عمرة رمضان</h3>
+              <div class="ticket-route">
+                <div class="code"><b>CAI</b><span>القاهرة</span></div>
+                <div class="route-line"><svg aria-hidden="true"><use href="#i-plane"/></svg></div>
+                <div class="code"><b>MED</b><span>المدينة</span></div>
+              </div>
+              <dl class="ticket-fields">
+                <div><dt>المدة</dt><dd>العشر الأواخر</dd></div>
+                <div><dt>الإقامة</dt><dd>قريبة من الحرم</dd></div>
+                <div><dt>البداية</dt><dd>المدينة المنورة</dd></div>
+                <div><dt>المرافقة</dt><dd>مشرف من المكتب</dd></div>
+              </dl>
+            </div>
+            <div class="ticket-stub">
+              <span class="barcode" aria-hidden="true"></span>
+              <a class="btn btn-red btn-sm" href="https://wa.me/201013800803" data-msg="السلام عليكم، أريد حجز مكان في عمرة رمضان" target="_blank" rel="noopener">احجز مكانك</a>
+            </div>
+          </article>
+
+          <article class="ticket" data-reveal="ticket" style="--d:.24s;--r:5deg">
+            <div class="ticket-main">
+              <header class="ticket-top">
+                <span class="ticket-brand"><svg aria-hidden="true"><use href="#i-logo"/></svg>سيف واي</span>
+                <span class="ticket-tag">للعائلات</span>
+              </header>
+              <h3>عمرة مميزة</h3>
+              <div class="ticket-route">
+                <div class="code"><b>CAI</b><span>القاهرة</span></div>
+                <div class="route-line"><svg aria-hidden="true"><use href="#i-plane"/></svg></div>
+                <div class="code"><b>JED</b><span>جدة</span></div>
+              </div>
+              <dl class="ticket-fields">
+                <div><dt>المدة</dt><dd>١٠ ليالٍ</dd></div>
+                <div><dt>الإقامة</dt><dd>فنادق ٥ نجوم</dd></div>
+                <div><dt>الزيارة</dt><dd>مكة والمدينة</dd></div>
+                <div><dt>الطيران</dt><dd>مباشر ذهابًا وعودة</dd></div>
+              </dl>
+            </div>
+            <div class="ticket-stub">
+              <span class="barcode" aria-hidden="true"></span>
+              <a class="btn btn-red btn-sm" href="https://wa.me/201013800803" data-msg="السلام عليكم، أريد الاستفسار عن برنامج العمرة المميزة" target="_blank" rel="noopener">اسأل عن الموعد</a>
+            </div>
+          </article>
+        </div>
+
+        <p class="programs-note" data-reveal>وبرامج الحج متاحة حسب الموسم. <a href="https://wa.me/201013800803" data-msg="السلام عليكم، أريد الاستفسار عن مواعيد التسجيل في الحج" target="_blank" rel="noopener">اسأل عن مواعيد التسجيل</a></p>
+      </div>
+    </section>
+
+    <!-- ===== JOURNEY ===== -->
+    <section class="journey" id="journey">
+      <div class="container journey-grid">
+        <div class="journey-intro">
+          <h2 data-split>رحلتك معنا،<br>خطوة بخطوة</h2>
+          <p data-reveal>فريقنا يتابع معك من أول استفسار حتى ترجع إلى بيتك بالسلامة، وأي سؤال له رد على واتساب طوال الرحلة.</p>
+          <a class="btn btn-blue" data-reveal href="https://wa.me/201013800803" data-msg="السلام عليكم، أريد بدء التسجيل في رحلة عمرة" target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="#i-wa"/></svg>ابدأ التسجيل
+          </a>
+        </div>
+
+        <div class="steps-wrap">
+          <div class="steps-line" aria-hidden="true">
+            <span class="steps-fill"></span>
+            <span class="steps-plane"><svg><use href="#i-plane"/></svg></span>
+          </div>
+          <ol class="steps">
+            <li class="step">
+              <span class="step-num">١</span>
+              <h3>اختيار البرنامج</h3>
+              <p>تتواصل معنا أو تزورنا في المكتب، ونساعدك تختار البرنامج المناسب لميزانيتك ومواعيدك.</p>
+            </li>
+            <li class="step">
+              <span class="step-num">٢</span>
+              <h3>الأوراق والتأشيرة</h3>
+              <p>نجهّز معك الأوراق المطلوبة، ونستخرج التأشيرة، ونحجز الطيران، وتستلم كل المستندات قبل السفر.</p>
+            </li>
+            <li class="step">
+              <span class="step-num">٣</span>
+              <h3>السفر والسكن</h3>
+              <p>استقبال عند الوصول وانتقال مباشر إلى الفندق، مع برنامج واضح لكل يوم من أيام الرحلة.</p>
+            </li>
+            <li class="step">
+              <span class="step-num">٤</span>
+              <h3>أداء المناسك</h3>
+              <p>مرافقة وإرشاد أثناء أداء العمرة، وزيارة المسجد النبوي والمزارات في المدينة المنورة.</p>
+            </li>
+            <li class="step">
+              <span class="step-num">٥</span>
+              <h3>العودة بالسلامة</h3>
+              <p>نتابع معك ومع أهلك حتى تصل إلى بيتك، ونبقى على تواصل لرحلتك القادمة.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EGYPT (horizontal) ===== -->
+    <section class="egypt" id="egypt">
+      <div class="egypt-stage">
+        <div class="egypt-track">
+          <div class="egypt-intro">
+            <h2 data-split>اكتشف مصر<br>مع عائلتك</h2>
+            <p data-reveal>رحلات داخلية منظمة للعائلات والمجموعات والمدارس، انطلاقًا من أبوحماد بأتوبيسات مكيّفة.</p>
+            <a class="btn btn-blue" data-reveal href="https://wa.me/201013800803" data-msg="السلام عليكم، أريد معرفة موعد الرحلة الداخلية القادمة" target="_blank" rel="noopener">اسأل عن الرحلة القادمة</a>
+          </div>
+
+          <article class="place">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1705628080778-f86b2f90a114?auto=format&fit=crop&w=1000&q=75" alt="جمال أمام أهرامات الجيزة">
+            <div class="place-cap"><h3>الأهرامات وأبو الهول</h3><p>رحلة يوم كامل في الجيزة</p></div>
+          </article>
+          <article class="place">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1587975844610-40f1ad10d07e?auto=format&fit=crop&w=1000&q=75" alt="أعمدة معبد الكرنك بالأقصر">
+            <div class="place-cap"><h3>معابد الأقصر</h3><p>الكرنك ووادي الملوك على ضفاف النيل</p></div>
+          </article>
+          <article class="place">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1738829235767-83963c09647c?auto=format&fit=crop&w=1000&q=75" alt="بالونات طائرة فوق صحراء الأقصر">
+            <div class="place-cap"><h3>البالون الطائر</h3><p>شروق الشمس فوق البر الغربي</p></div>
+          </article>
+          <article class="place">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1708711973477-1373f8eb65db?auto=format&fit=crop&w=1000&q=75" alt="مياه البحر الأحمر والجبال">
+            <div class="place-cap"><h3>الغردقة</h3><p>شواطئ ورحلات بحرية وغطس</p></div>
+          </article>
+          <article class="place">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1649103156470-7a818c99c744?auto=format&fit=crop&w=1000&q=75" alt="مظلات على شاطئ شرم الشيخ">
+            <div class="place-cap"><h3>شرم الشيخ</h3><p>إجازة صيفية للعائلة على البحر</p></div>
+          </article>
+        </div>
+        <div class="egypt-progress" aria-hidden="true"><span></span></div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <h2 data-split>زورنا أو راسلنا،<br>ونرتّب لك الباقي</h2>
+          <p data-reveal>نرد على أسئلتك عن البرامج والمواعيد والأوراق المطلوبة، ونستقبلكم في المكتب يوميًا.</p>
+          <a class="btn btn-wa" data-reveal href="https://wa.me/201013800803" data-msg="السلام عليكم، أريد الاستفسار عن رحلة" target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="#i-wa"/></svg>راسلنا على واتساب
+          </a>
+
+          <dl class="contact-list">
+            <div data-reveal>
+              <dt>العنوان</dt>
+              <dd>أبوحماد، شارع عمرو بن العاص، بجوار مكتبة حمادة، محافظة الشرقية</dd>
+            </div>
+            <div data-reveal>
+              <dt>الهواتف</dt>
+              <dd class="phones">
+                <a href="tel:+201013800803" dir="ltr">010 1380 0803</a>
+                <a href="tel:+201064224644" dir="ltr">010 6422 4644</a>
+                <a href="tel:+201027776950" dir="ltr">010 2777 6950</a>
+                <a href="tel:+201120324141" dir="ltr">011 2032 4141</a>
+                <a href="tel:+20553410051" dir="ltr">055 341 0051</a>
+              </dd>
+            </div>
+            <div data-reveal>
+              <dt>المواعيد</dt>
+              <dd>نستقبلكم يوميًا، وواتساب متاح طوال الأسبوع</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="contact-map" data-reveal>
+          <iframe title="موقع مكتب سيف واي للسياحة في أبوحماد" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=Amr+Ibn+Al+Aas+St,+Abu+Hammad,+Sharqia,+Egypt&hl=ar&z=15&output=embed"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="#top" class="brand light">
+        <svg class="brand-mark" aria-hidden="true"><use href="#i-logo"/></svg>
+        <span class="brand-text"><b>سيف واي</b><small>للسياحة والسفر</small></span>
+      </a>
+      <p>بإدارة محمد حجاب، أبوحماد، الشرقية</p>
+      <p class="copy">© ٢٠٢٦ سيف واي للسياحة. جميع الحقوق محفوظة.</p>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/201013800803" data-msg="السلام عليكم، أريد الاستفسار عن برامج سيف واي للسياحة" target="_blank" rel="noopener" aria-label="راسلنا على واتساب">
+    <svg aria-hidden="true"><use href="#i-wa"/></svg>
+  </a>
+
+  <script src="js/main.js?v=6"></script>
+</body>
+</html>
